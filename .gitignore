@@ -1,0 +1,7 @@
+server/node_modules/
+server/coverage/
+npm-debug.log
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
+.codacy/
